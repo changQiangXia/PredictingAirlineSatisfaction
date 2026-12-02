@@ -1,0 +1,61 @@
+# Kaggle data and generated artifacts
+input/
+external/
+data/*.csv
+data/*.parquet
+data/*.npy
+data/*.npz
+oof/
+preds/
+submissions/
+models/
+checkpoints/
+rtdl_checkpoints/
+shared/
+shared2/
+shared3/
+shared4/
+shared5/
+shared6/
+shared7/
+newpub/
+pubdl/
+pub_new/
+public/
+kernel_out/
+remote_outputs/
+
+# Large archives and tensor formats
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.parquet
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.pkl
+
+# Local caches and logs
+cache/
+catboost_info/
+logs/
+__pycache__/
+*.py[cod]
+*.log
+*.out
+
+# Credentials and local environment
+.env
+.kaggle/
+.venv/
+venv/
+*.pem
+*.key
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store

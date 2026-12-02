@@ -1,0 +1,235 @@
+{
+  "competition": "playground-series-s6e10",
+  "team_name": "CHEN Xiang",
+  "team_id": 17024637,
+  "updated_utc": "2026-10-31T21:55:46Z",
+  "deadline_utc": "2026-10-31T23:59:00Z",
+  "policy": "private-first; no submission without explicit user approval",
+  "quota_observed": {
+    "today_used": 10,
+    "daily_limit": 10,
+    "remaining_today": 0,
+    "lifetime_submissions": 115
+  },
+  "current_online_reference": {
+    "file": "a03_negstu_t05_dis01.csv",
+    "path": "submissions/a03_negstu_t05_dis01.csv",
+    "ref": 57826387,
+    "public_score": 0.96225,
+    "status": "COMPLETE",
+    "md5": "27240120bf01a49ce6803f827d91778a",
+    "user_confirmation": "B3 is stronger than a03_hedge_dis01.csv",
+    "reason": "current strongest own-asset candidate confirmed by the user"
+  },
+  "next_challenger": {
+    "file": "a03_student_global_p105.csv",
+    "path": "submissions/a03_student_global_p105.csv",
+    "md5": "351f606e954bc96733205d6199614204",
+    "status": "COMPLETE and rejected",
+    "ref": 57829258,
+    "public_score": 0.96221,
+    "decision": "rejected; one display tick below B3",
+    "formula": "rank(a03) + 0.105 * (rank(a03) - rank(student_seedavg5))",
+    "oof_path": "oof/fam_student_global_p105_foldnorm_oof.csv",
+    "oof": 0.96300651,
+    "oof_gain_vs_B1": 0.0000254,
+    "folds_positive": "5/5",
+    "de_long_z_vs_B1": 3.91,
+    "public_60k_bootstrap_p_better": 0.833,
+    "rho_vs_B3": 0.9997093,
+    "rho_vs_rejected_clean292": 0.99863427,
+    "closed_related": "a03_student_global_p075.csv; same causal direction, do not submit"
+  },
+  "preferred_challenger": {
+    "file": "a03_dualneg_seg_a004_c060.csv",
+    "path": "submissions/a03_dualneg_seg_a004_c060.csv",
+    "md5": "b8a5674e2abb2ecec7586332784627a9",
+    "status": "COMPLETE and rejected",
+    "ref": 57827967,
+    "public_score": 0.9621,
+    "decision": "rejected; -1.5e-4 versus B3; all correlated clean-292 negative-correction variants closed",
+    "base": "a03_hedge_dis01.csv",
+    "student_component": "a03_tail_s05_w05_seedavg5.csv",
+    "weak_component": "mega_clean331_c003.csv",
+    "formula": "rank(B1) + 0.04 * (rank(B1) - rank(student)) + 0.60 * (rank(B1) - rank(clean292)) on two loyal segments",
+    "oof_path": "oof/fam_double_neg_seg_a004_c060_foldnorm_oof.csv",
+    "oof": 0.96308334,
+    "fold_normalized_oof": 0.96308502,
+    "oof_gain_vs_B1": 0.000102,
+    "folds_positive": "5/5",
+    "de_long_z_vs_B1": 6.41,
+    "de_long_z_vs_B3seed5": 5.2,
+    "public_60k_bootstrap_p_better": 0.965,
+    "risk": "dual OOF-backed correction layered on the public-LB-selected a03 anchor; single public probe may remain inside display noise"
+  },
+  "simpler_challenger": {
+    "file": "a03_negweak_seg_c60.csv",
+    "path": "submissions/a03_negweak_seg_c60.csv",
+    "md5": "99ed9af7667907d7b1d170d6f1b2bde5",
+    "status": "closed; do not submit because it shares the rejected causal direction",
+    "formula": "rank(B1) + 0.60 * (rank(B1) - rank(clean292)) on two loyal segments",
+    "oof_path": "oof/fam_clean_negweak_seg_c60_oof.csv",
+    "oof": 0.96308016,
+    "oof_gain_vs_B1": 0.0000992,
+    "folds_positive": "5/5",
+    "de_long_z_vs_B1": 6.43
+  },
+  "lower_noise_reference": {
+    "file": "a03_negstu5_dis01.csv",
+    "path": "submissions/a03_negstu5_dis01.csv",
+    "md5": "3c2a6b641aa1c9d9296e25b3ef048d7d",
+    "status": "prepared; not submitted",
+    "oof": 0.9630067,
+    "rationale": "five-seed B3 bag reduces seed noise; OOF gain over single-seed B3 is small"
+  },
+  "private_hedge_upgrade": {
+    "file": "fam_clean_negstu_s10.csv",
+    "path": "submissions/fam_clean_negstu_s10.csv",
+    "status": "COMPLETE; retained as private hedge; did not replace B3",
+    "ref": 57832146,
+    "public_score": 0.96193,
+    "submitted_utc": "2026-10-31T08:05:11.677Z",
+    "md5": "1bfc21841fc84562aa298bfd04ef4243",
+    "formula": "rank(famBag7_clean_conf) + 0.10 * (rank(famBag7_clean_conf) - rank(a03_tail_s05_w05_seedavg10))",
+    "oof": 0.96300647,
+    "oof_gain_vs_B1": 0.0000255,
+    "folds_positive_vs_B1": "5/5",
+    "full_oof_bootstrap_ci": [0.0000128, 0.0000363],
+    "rho_vs_B3": 0.990303,
+    "reason": "ten-seed student reduces test variance and improves the pure OOF hedge"
+  },
+  "public_scan_challenger": {
+    "pure_hedge": {
+      "file": "fam_combo_xr_a007_c009.csv",
+      "path": "submissions/fam_combo_xr_a007_c009.csv",
+      "md5": "126f0d3acb0713c3bc5738e4ad7f0827",
+      "status": "prepared; PASS; not submitted",
+      "oof": 0.96301742,
+      "fold_delta_vs_b3_mean": 0.000012175,
+      "folds_positive_vs_b3": "5/5",
+      "full_oof_bootstrap_ci": [0.0000037, 0.0000224],
+      "rho_vs_b3": 0.989888
+    },
+    "a03_direct": {
+      "file": "a03_xr_direct_a007_c009.csv",
+      "path": "submissions/a03_xr_direct_a007_c009.csv",
+      "md5": "4963bce67ad0145c9859eeeafb2f77c0",
+      "status": "COMPLETE and rejected; public 0.96224",
+      "ref": 57851117,
+      "public_score": 0.96224,
+      "decision": "one display tick below B3; do not select",
+      "rho_vs_b3": 0.999692
+    },
+    "a03_gated": {
+      "file": "a03_xr_combo_a007_c009_dis01.csv",
+      "path": "submissions/a03_xr_combo_a007_c009_dis01.csv",
+      "md5": "39ed2322b32812e351fc023785e57fb1",
+      "status": "prepared; PASS; not submitted",
+      "rho_vs_b3": 0.999705
+    },
+    "family_median": {
+      "pure_hedge": {
+        "file": "fam_combo_xr_fam_a007_c014.csv",
+        "path": "submissions/fam_combo_xr_fam_a007_c014.csv",
+        "md5": "4a8c9c1c1a3982b1c5b9fe7b099dd93f",
+        "status": "prepared; PASS; not submitted",
+        "oof": 0.96302962,
+        "fold_delta_vs_b3_mean": 0.00002438,
+        "folds_positive_vs_b3": "5/5",
+        "full_oof_bootstrap_ci": [0.0000131, 0.0000383],
+        "de_long_z_vs_b3": 3.55,
+        "rho_vs_b3": 0.989545
+      },
+      "a03_direct": {
+        "file": "a03_xr_fam_direct_a007_c014.csv",
+        "path": "submissions/a03_xr_fam_direct_a007_c014.csv",
+        "md5": "66c7e3d673fb3b92922d5bf0676c7273",
+        "status": "COMPLETE and rejected; public 0.96223",
+        "ref": 57851359,
+        "public_score": 0.96223,
+        "decision": "two display ticks below B3; do not select",
+        "rho_vs_b3": 0.999583
+      },
+      "a03_gated": {
+        "file": "a03_xr_fam_dis01.csv",
+        "path": "submissions/a03_xr_fam_dis01.csv",
+        "md5": "eb5afb1ea62cb6f8fbba9cae7e701eb2",
+        "status": "prepared; PASS; not submitted",
+        "rho_vs_b3": 0.99999843
+      }
+    },
+    "family3_residual": {
+      "pure_hedge": {
+        "file": "fam_combo_xr_fam3_a004_c012_d008.csv",
+        "path": "submissions/fam_combo_xr_fam3_a004_c012_d008.csv",
+        "md5": "113a3d8f8076738c58052b2b5ed58f7c",
+        "status": "prepared; PASS; not submitted",
+        "oof": 0.96303316,
+        "fold_delta_vs_b3_mean": 0.000027921,
+        "folds_positive_vs_b3": "5/5",
+        "full_oof_bootstrap_ci": [0.0000130, 0.0000421],
+        "de_long_z_vs_b3": 3.72,
+        "rho_vs_b3": 0.990722
+      },
+      "a03_direct": {
+        "file": "a03_xr_fam3_direct_a004_c012_d008.csv",
+        "path": "submissions/a03_xr_fam3_direct_a004_c012_d008.csv",
+        "md5": "4b1983a329ef81e84609526297c4bcbc",
+        "status": "COMPLETE and rejected; public 0.96223",
+        "ref": 57851544,
+        "public_score": 0.96223,
+        "decision": "public below B3; do not select",
+        "rho_vs_b3": 0.999521
+      }
+    },
+    "source": "xiffly/s6e10-112-stack-inputs-20261031 :: combo_p24_realmlp_v4fa_s42",
+    "selection_note": "family3_residual is the strongest OOF challenger; use its direct a03 form for an approved online check and its pure hedge for private diversity."
+  },
+  "provisional_private_portfolio": {
+    "performance": "submissions/a03_negstu_t05_dis01.csv",
+    "hedge": "submissions/fam_clean_negstu_s10.csv",
+    "pair_rho": 0.990303,
+    "status": "both candidates are scored on Kaggle; B3 remains the representative; final two-seat selection is manual"
+  },
+  "segment_hedge_candidates": [
+    {
+      "file": "a03_seghedge005.csv",
+      "md5": "a7c55b75b9754e4e707fda95eadba224"
+    },
+    {
+      "file": "a03_seghedge010.csv",
+      "md5": "242de45b8186ce2468365fcfd3b3c017"
+    },
+    {
+      "file": "a03_seghedge020.csv",
+      "md5": "9f8ef053632f96f8fe6f35ee9678a11f"
+    }
+  ],
+  "closed_recent_candidates": [
+    {
+      "file": "a03_less03.csv",
+      "ref": 57825147,
+      "decision": "closed; same display score but weaker tie ordering"
+    },
+    {
+      "file": "a03_condstu_top40_dis01.csv",
+      "ref": 57826961,
+      "decision": "closed; did not replace B3"
+    },
+    {
+      "file": "a03_dualneg_seg_a004_c060.csv",
+      "ref": 57827967,
+      "public_score": 0.9621,
+      "decision": "closed; public -1.5e-4 versus B3 despite strong OOF"
+    }
+  ],
+  "selection_notes": {
+    "public": "do not chase probing or public-only high scores",
+    "private": "retain an OOF-backed candidate and a distinct risk hedge",
+    "public_private": "public LB is only 20% of test; top authors have acknowledged probing",
+    "latest_rejection": "OOF +1.02e-4 did not transfer; the public score fell 1.5e-4",
+    "latest_hedge": "fam_clean_negstu_s10 scored 0.96193, tied the old hedge but retains the stronger 10-seed pure-OOF construction",
+    "latest_direct_rejection": "a03_xr_fam3_direct_a004_c012_d008 scored 0.96223 despite OOF proxy +2.8e-5 over B3; B3 remains representative"
+  },
+  "manual_action_required": "Before the deadline, select the final two submissions in Kaggle My Submissions after reviewing the persisted candidate evidence. The API does not expose the selected-seat marker."
+}
