@@ -5,6 +5,20 @@
   "updated_utc": "2026-10-31T21:55:46Z",
   "deadline_utc": "2026-10-31T23:59:00Z",
   "policy": "private-first; no submission without explicit user approval",
+  "final_competition_result": {
+    "public_rank": 43,
+    "public_score": 0.96225,
+    "private_rank": 1035,
+    "private_score": 0.96212,
+    "team_count": 3735,
+    "best_account_private_submission": {
+      "file": "clean247_096188.csv",
+      "ref": 57813341,
+      "public_score": 0.96188,
+      "private_score": 0.96237
+    },
+    "postmortem": "docs/S6E10_TOP_SOLUTIONS_FINAL_REVIEW_2026_12_03.md"
+  },
   "quota_observed": {
     "today_used": 10,
     "daily_limit": 10,
@@ -231,5 +245,6 @@
     "latest_hedge": "fam_clean_negstu_s10 scored 0.96193, tied the old hedge but retains the stronger 10-seed pure-OOF construction",
     "latest_direct_rejection": "a03_xr_fam3_direct_a004_c012_d008 scored 0.96223 despite OOF proxy +2.8e-5 over B3; B3 remains representative"
   },
-  "manual_action_required": "Before the deadline, select the final two submissions in Kaggle My Submissions after reviewing the persisted candidate evidence. The API does not expose the selected-seat marker."
+  "manual_action_required": "Before the deadline, select the final two submissions in Kaggle My Submissions after reviewing the persisted candidate evidence. The API does not expose the selected-seat marker.",
+  "manual_action_status": "Competition closed. Final result is recorded above for postmortem analysis."
 }

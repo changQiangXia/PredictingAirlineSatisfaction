@@ -26,6 +26,11 @@ The large public/private reversal is analyzed in the final report:
 - `docs/`: focused audits and the final public-solution review.
 - `data/README.md`: expected input layout and data exclusions.
 
+The primary Python entry points use `s6e10_common.C.ROOT`, resolved from the repository
+location. Several historical helper scripts under `src/` contain AutoDL-specific interpreter,
+workspace or credential-file paths. Use the portable Python modules or adapt those wrappers for a
+new host.
+
 The main post-mortem conclusion is that class-conditional generative models were the decisive
 model family. The strongest public solutions modeled `P(features | label)` or the joint
 `P(features, label)`. Logistic stacks built only from public OOF pairs converged around
@@ -87,3 +92,7 @@ kept out of this repository; the report contains summaries, numeric results and 
 
 No Kaggle competition data, submission files, model weights, credentials or private API tokens
 are committed to this repository.
+
+## License
+
+No license has been declared. Add one before redistributing or accepting external contributions.

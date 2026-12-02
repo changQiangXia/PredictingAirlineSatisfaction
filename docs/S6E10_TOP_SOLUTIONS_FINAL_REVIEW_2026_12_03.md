@@ -613,9 +613,10 @@ Vivillon 队伍的独立 write-up 缺失。成员 ewtherka 的公开 kernel 给�
 
 本地文件：
 
-- [final_private_leaderboard.csv](/root/autodl-tmp/s6e10/docs/final_private_leaderboard.csv)
-- [leaderboard_public_private_merged.csv](/root/autodl-tmp/s6e10/docs/leaderboard_public_private_merged.csv)
-- [writeups_s6e10_final](/root/autodl-tmp/s6e10/docs/writeups_s6e10_final)
+- [final_private_leaderboard.csv](final_private_leaderboard.csv)
+- [leaderboard_public_private_merged.csv](leaderboard_public_private_merged.csv)
+
+公开 write-up 原文未纳入仓库，原始链接见本节末尾。
 
 主要公开来源：
 
